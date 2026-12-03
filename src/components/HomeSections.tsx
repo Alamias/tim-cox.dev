@@ -61,7 +61,7 @@ export function HomeSections() {
               Frontend architecture for products people actually use
             </h2>
             <p className='mt-4 max-w-xl text-base leading-relaxed text-ink-muted'>
-              From Station.com-era MMO platforms to modern React/Next.js stacks,
+              From large-scale MMO web platforms to modern React/Next.js stacks,
               I focus on performance, shared UI systems, and shipping reliably
               with product and design partners.
             </p>

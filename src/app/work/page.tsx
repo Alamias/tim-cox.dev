@@ -6,7 +6,7 @@ import { pageMetadata } from "@/data/seo";
 export const metadata: Metadata = pageMetadata({
   title: "Frontend Developer Work",
   description:
-    "Portfolio of Tim Cox, a senior frontend developer open to work. React, Next.js, and TypeScript at Intrepid, Ambry, Disney, and Sony Online Entertainment.",
+    "Portfolio of Tim Cox, a senior frontend engineer open to work. React, Next.js, and TypeScript at Intrepid, Ambry, Disney, and Sony Online Entertainment.",
   path: "/work",
   keywords: [
     "frontend developer portfolio",

@@ -67,6 +67,7 @@ export function HomeHero() {
               }}
             >
               {word}
+              {i < nameWords.length - 1 ? ' ' : ''}
             </motion.span>
           ))}
         </h1>

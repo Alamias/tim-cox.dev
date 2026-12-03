@@ -21,6 +21,8 @@ export type Experience = {
   summary: string;
   highlights: string[];
   stack: string[];
+  /** Hide the date range on cards and work pages (kept for sorting and gallery logic) */
+  hideDates?: boolean;
   titles?: string[];
   caseStudies?: CaseStudy[];
   accent: string;
@@ -34,14 +36,14 @@ export const profile = {
   title: 'Senior Frontend Engineer',
   location: 'Ontario, California',
   tagline:
-    '15+ years building and deploying production web platforms for gaming, medical, and entertainment companies, used by millions of users—React, Next.js, and TypeScript at scale.',
+    'Extensive experience building and deploying production web platforms for gaming, healthcare, and entertainment companies, used by millions of users—React, Next.js, and TypeScript at scale.',
   about: [
-    'I’m a Senior Frontend Engineer with 15+ years of experience building scalable applications used by millions of people and serving billions of page views. I specialize in React, Next.js, and TypeScript, with a focus on frontend architecture, performance optimization, and maintainable UI systems.',
+    'I’m a Senior Frontend Engineer with extensive experience building scalable applications used by millions of people and serving billions of page views. I specialize in React, Next.js, and TypeScript, with a focus on frontend architecture, performance optimization, and maintainable UI systems.',
     'At Intrepid Studios I architected and led development across the Ashes of Creation customer-facing site and internal tools, modernizing legacy systems into scalable React platforms. Earlier, at Sony Online Entertainment, I shipped marketing, e-commerce, and account systems for EverQuest, DC Universe Online, PlanetSide 2, and more—including A/B tests that lifted engagement by about 30%.',
     'I own frontend systems end to end—from architecture through production—partnering with product, UX, and backend teams to ship reliable, performant experiences.',
   ],
   email: 'timcox6772@gmail.com',
-  linkedin: 'https://www.linkedin.com/in/tim-cox-49788a1',
+  linkedin: 'https://www.linkedin.com/in/tim-cox-dev',
   github: 'https://github.com/Alamias',
   skills: [
     'React',
@@ -71,23 +73,23 @@ export const experiences: Experience[] = [
     shortName: 'Intrepid',
     role: 'Senior Frontend Engineer',
     roles: [
-      'Senior Frontend Developer (Oct 2025 – Feb 2026)',
-      'Sr Frontend Engineer / Frontend Developer (Jun 2022 – Feb 2026)',
+      'Senior Frontend Engineer (Sep 2025 – Feb 2026)',
+      'Frontend Engineer (Jun 2022 – Sep 2025)',
     ],
     location: 'Remote / San Diego, CA',
     start: '2022',
     end: '2026',
     period: 'Jun 2022 – Feb 2026',
     summary:
-      'Led frontend architecture for the Ashes of Creation web platform and internal admin tools—migrating legacy Angular to React/Next.js, improving performance, and shipping shared UI systems across teams.',
+      'Owned most of the frontend for the Ashes of Creation web platform and internal tools—migrating legacy Angular to React/Next.js, improving performance, and building a shared Tailwind design system.',
     highlights: [
-      'Architected the Ashes of Creation customer site and internal tools with React, Next.js, and TypeScript.',
-      'Migrated legacy Angular applications to React, improving load times by roughly 25–30%.',
-      'Improved performance 35–45% via rendering, data fetching, and CloudFront CDN caching.',
-      'Built reusable component libraries that improved cross-team consistency by ~20%.',
-      'Added Jest / React Testing Library coverage and CI/CD workflows to reduce regressions.',
-      'Owned client/server state with React Query, Redux, and context; contributed to REST/GraphQL API design.',
-      'Leveraged SSR, SSG, and ISR for SEO and content delivery gains of 20–30%.',
+      'Owned most of the frontend for the Ashes of Creation web platform (accounts, profiles, news, homepage, store, and internal tools), which peaked at about 1 million pageviews a day.',
+      'Improved performance by 35% or more by fixing rendering and data-fetching problems and tuning CloudFront caching.',
+      'Fixed the site when it started crashing under launch-day load by correcting how images were cached in CloudFront.',
+      'Led the move from legacy Angular apps to React and Next.js, cutting load times by at least 25%.',
+      'Turned Figma designs into a Tailwind design system shared by a two-person frontend team.',
+      'Shipped the account system (sign-up, login, 2FA, email verification, purchase history) and the store (cart, checkout, promotions, entitlements).',
+      'Set up Jest, React Testing Library, and Playwright in GitHub Actions so failing tests blocked the build.',
     ],
     stack: [
       'React',
@@ -119,7 +121,7 @@ export const experiences: Experience[] = [
         changes:
           'I improved delivery using AWS CloudFront, Next.js image optimization, and lazy loading for images and content below the fold.',
         result:
-          'I verified the changes using Chrome DevTools, especially the Network tab, along with Lighthouse. Across the site, these changes contributed to roughly a 35–45% overall performance improvement and made the initial experience noticeably faster.',
+          'I verified the changes using Chrome DevTools, especially the Network tab, along with Lighthouse. Across the site, these changes contributed to at least a 35% overall performance improvement and made the initial experience noticeably faster.',
       },
       {
         title: 'Building a reusable UI system',
@@ -204,7 +206,8 @@ export const experiences: Experience[] = [
     location: 'Glendale, CA',
     start: '2015',
     end: '2015',
-    period: 'Jul 2015 – Sep 2015',
+    period: '',
+    hideDates: true,
     summary:
       'Built customer-facing and backend web tools for Disney—metadata storage, uploads, and email capture—ramping quickly on Java, JSP, PHP, and Spring.',
     highlights: [
@@ -232,15 +235,16 @@ export const experiences: Experience[] = [
     shortName: 'SOE',
     role: 'Senior Web Developer',
     roles: [
-      'Senior Web Developer (Jul 2005 – Feb 2015)',
-      'Web Developer (Jun 1999 – Jul 2005)',
+      'Senior Web Developer',
+      'Web Developer',
     ],
     location: 'San Diego, CA',
     start: '1999',
     end: '2015',
-    period: 'Jun 1999 – Feb 2015',
+    period: '',
+    hideDates: true,
     summary:
-      'Nearly sixteen years building marketing, e-commerce, registration, and account platforms for SOE’s MMO portfolio—EverQuest, EverQuest II, Star Wars Galaxies, Vanguard, PlanetSide 2, DC Universe Online, and more serving over a billion page views for millions of users during that time.',
+      'Built marketing, e-commerce, registration, and account platforms for SOE’s MMO portfolio—EverQuest, EverQuest II, Star Wars Galaxies, Vanguard, PlanetSide 2, DC Universe Online, and more serving over a billion page views for millions of users.',
     highlights: [
       'Shipped customer-facing and backend apps for marketing, storefronts, and account management across SOE’s catalog.',
       'Drove A/B-tested registration and retention flows that improved engagement (~30% in key experiments).',

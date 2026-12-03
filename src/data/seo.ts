@@ -7,12 +7,12 @@ export const site = {
   name: profile.name,
   givenName: "Tim",
   familyName: "Cox",
-  jobTitle: "Senior Frontend Developer",
+  jobTitle: "Senior Frontend Engineer",
   status: "Open to work",
-  title: "Tim Cox — Senior Frontend Developer for Hire | React, Next.js",
-  titleShort: "Tim Cox — Senior Frontend Developer",
+  title: "Tim Cox — Senior Frontend Engineer for Hire | React, Next.js",
+  titleShort: "Tim Cox — Senior Frontend Engineer",
   description:
-    "Tim Cox is a senior frontend developer open to work. 15+ years with React, Next.js, and TypeScript. Seeking remote or hybrid roles near Ontario, California.",
+    "Tim Cox is a senior frontend engineer open to work. Extensive experience with React, Next.js, and TypeScript. Seeking remote or hybrid roles near Ontario, California.",
   locale: "en_US",
   location: profile.location,
   email: profile.email,
@@ -49,7 +49,7 @@ export const extraMeta = {
   "geo.placename": "Ontario, California",
   coverage: "Ontario, California, United States",
   subject:
-    "Tim Cox, senior frontend developer open to work, React, Next.js, TypeScript",
+    "Tim Cox, senior frontend engineer open to work, React, Next.js, TypeScript",
   "profile:first_name": "Tim",
   "profile:last_name": "Cox",
   availability: "open to work",
@@ -165,7 +165,7 @@ export function personJsonLd() {
         },
         seeks: {
           "@type": "Demand",
-          name: "Senior Frontend Developer role",
+          name: "Senior Frontend Engineer role",
           description:
             "Open to senior frontend and frontend-focused full-stack roles. Remote, or hybrid near Ontario, California.",
         },

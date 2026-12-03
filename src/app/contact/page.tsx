@@ -5,7 +5,7 @@ import { pageMetadata } from "@/data/seo";
 export const metadata: Metadata = pageMetadata({
   title: "Contact — Hire a Frontend Developer",
   description:
-    "Tim Cox is a senior frontend developer looking for work. Reach out about React, Next.js, and TypeScript roles—remote or hybrid near Ontario, California.",
+    "Tim Cox is a senior frontend engineer looking for work. Reach out about React, Next.js, and TypeScript roles—remote or hybrid near Ontario, California.",
   path: "/contact",
   keywords: [
     "hire Tim Cox",

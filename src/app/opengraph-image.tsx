@@ -1,6 +1,6 @@
 import { ImageResponse } from "next/og";
 
-export const alt = "Tim Cox - Senior Frontend Developer";
+export const alt = "Tim Cox - Senior Frontend Engineer";
 export const size = {
   width: 1200,
   height: 630,
@@ -105,7 +105,7 @@ export default function OpenGraphImage() {
                 marginTop: 6,
               }}
             >
-              Developer for Hire
+              Engineer for Hire
             </div>
           </div>
 

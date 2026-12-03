@@ -44,7 +44,6 @@ export const profile = {
   ],
   email: 'timcox6772@gmail.com',
   linkedin: 'https://www.linkedin.com/in/tim-cox-dev',
-  github: 'https://github.com/Alamias',
   skills: [
     'React',
     'Next.js',

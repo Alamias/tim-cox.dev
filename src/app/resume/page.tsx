@@ -140,7 +140,7 @@ export default function ResumePage() {
                 <h3 className="font-display text-lg font-semibold text-ink">
                   {job.company}
                 </h3>
-                {"period" in job && job.period ? (
+                {job.period ? (
                   <p className="text-sm text-ink-faint">{job.period}</p>
                 ) : null}
               </div>
@@ -152,8 +152,7 @@ export default function ResumePage() {
               </p>
               <div className="mt-5 space-y-6">
                 {job.roles.map((role, roleIndex) => {
-                  const title = "title" in role ? role.title : undefined;
-                  const period = "period" in role ? role.period : undefined;
+                  const { title, period } = role;
 
                   return (
                     <div key={`${job.company}-${title ?? "role"}-${period ?? roleIndex}`}>

@@ -5,7 +5,38 @@ export const resumeFiles = {
   docx: '/resume/Tim-Cox-Resume.docx',
 } as const;
 
-export const resume = {
+type ResumeRole = {
+  title?: string;
+  period?: string;
+  bullets: string[];
+};
+
+type ResumeJob = {
+  company: string;
+  location?: string;
+  period?: string;
+  blurb: string;
+  roles: ResumeRole[];
+};
+
+type Resume = {
+  name: string;
+  title: string;
+  location: string;
+  phone: string;
+  email: string;
+  linkedin: string;
+  linkedinLabel: string;
+  website: string;
+  websiteLabel: string;
+  summary: string;
+  skillGroups: { label: string; items: string[] }[];
+  professionalDevelopment: string;
+  experience: ResumeJob[];
+  education: { school: string; focus: string; location: string };
+};
+
+export const resume: Resume = {
   name: 'Tim Cox',
   title: 'Senior Frontend Engineer',
   location: 'Ontario, CA',
@@ -174,4 +205,4 @@ export const resume = {
     focus: 'Coursework in Communications',
     location: 'La Mirada, CA',
   },
-} as const;
+};

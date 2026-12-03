@@ -83,9 +83,9 @@ export default async function ExperiencePage({ params }: Props) {
           >
             ← All work
           </Link>
-          <p className='mt-6 text-xs font-semibold uppercase tracking-[0.16em] text-accent sm:mt-8 sm:text-sm sm:tracking-[0.2em]'>
+          {exp.period && <p className='mt-6 text-xs font-semibold uppercase tracking-[0.16em] text-accent sm:mt-8 sm:text-sm sm:tracking-[0.2em]'>
             {exp.period}
-          </p>
+          </p>}
           <h1 className='font-display mt-3 text-3xl font-semibold tracking-tight text-balance text-ink sm:text-6xl'>
             {exp.company}
           </h1>
@@ -163,7 +163,8 @@ export default async function ExperiencePage({ params }: Props) {
           </ul>
           <p className='mt-6 text-xs leading-relaxed text-ink-faint'>
             Gallery images are historical website screenshots from Tim&apos;s
-            time at {exp.shortName} ({exp.start}–{exp.end}).
+            time at {exp.shortName}
+            {exp.hideDates ? '' : ` (${exp.start}–${exp.end})`}.
           </p>
         </aside>
       </div>

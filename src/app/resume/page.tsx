@@ -6,7 +6,7 @@ import { pageMetadata } from "@/data/seo";
 export const metadata: Metadata = pageMetadata({
   title: "Frontend Developer Resume",
   description:
-    "Resume for Tim Cox, senior frontend engineer open to work. 15+ years with React, Next.js, and TypeScript. Download PDF or DOCX.",
+    "Resume for Tim Cox, senior frontend engineer open to work. Extensive experience with React, Next.js, and TypeScript. Download PDF or DOCX.",
   path: "/resume",
   keywords: [
     "Tim Cox resume",
@@ -54,15 +54,6 @@ export default function ResumePage() {
         </a>
         <span className="hidden sm:inline"> · </span>
         <a
-          href={resume.github}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="text-accent hover:text-accent-deep"
-        >
-          {resume.githubLabel}
-        </a>
-        <span className="hidden sm:inline"> · </span>
-        <a
           href={resume.website}
           className="text-accent hover:text-accent-deep"
         >
@@ -106,18 +97,11 @@ export default function ResumePage() {
 
       <section className="mt-12">
         <h2 className="font-display text-xl font-semibold text-ink">
-          Areas of focus
+          Professional development
         </h2>
-        <ul className="mt-4 flex flex-wrap gap-2">
-          {resume.focusAreas.map((area) => (
-            <li
-              key={area}
-              className="rounded-md border border-line bg-canvas px-3 py-1.5 text-sm font-medium text-ink"
-            >
-              {area}
-            </li>
-          ))}
-        </ul>
+        <p className="mt-4 text-base leading-relaxed text-ink-muted">
+          {resume.professionalDevelopment}
+        </p>
       </section>
 
       <section className="mt-12">
@@ -156,7 +140,9 @@ export default function ResumePage() {
                 <h3 className="font-display text-lg font-semibold text-ink">
                   {job.company}
                 </h3>
-                <p className="text-sm text-ink-faint">{job.period}</p>
+                {"period" in job && job.period ? (
+                  <p className="text-sm text-ink-faint">{job.period}</p>
+                ) : null}
               </div>
               {job.location ? (
                 <p className="mt-1 text-sm text-ink-faint">{job.location}</p>

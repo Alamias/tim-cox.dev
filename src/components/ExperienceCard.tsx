@@ -60,9 +60,9 @@ export function ExperienceCard({
               transition={{ duration: 0.6, delay: 0.15 + index * 0.05 }}
             />
             <div className='absolute bottom-0 left-0 right-0 p-4 sm:p-6'>
-              <p className='text-[0.65rem] font-semibold uppercase tracking-[0.14em] text-white/80 sm:text-xs sm:tracking-[0.18em]'>
+              {experience.period && <p className='text-[0.65rem] font-semibold uppercase tracking-[0.14em] text-white/80 sm:text-xs sm:tracking-[0.18em]'>
                 {experience.period}
-              </p>
+              </p>}
               <h3 className='font-display mt-1 text-xl font-semibold leading-tight text-balance text-white sm:text-3xl'>
                 {experience.company}
               </h3>

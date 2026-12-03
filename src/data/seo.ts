@@ -17,7 +17,6 @@ export const site = {
   location: profile.location,
   email: profile.email,
   linkedin: profile.linkedin,
-  github: profile.github,
   keywords: [
     "Tim Cox",
     "Tim Cox frontend developer",
@@ -138,7 +137,7 @@ export function personJsonLd() {
             addressCountry: "US",
           },
         },
-        sameAs: [site.linkedin, site.github],
+        sameAs: [site.linkedin],
         knowsLanguage: "en",
         knowsAbout: [
           "Frontend development",

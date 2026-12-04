@@ -34,6 +34,7 @@ type Resume = {
   professionalDevelopment?: string;
   experience: ResumeJob[];
   education: { school: string; focus: string; location: string };
+  hobbies?: string;
 };
 
 export const resume: Resume = {
@@ -47,7 +48,7 @@ export const resume: Resume = {
   website: 'https://tim-cox.dev',
   websiteLabel: 'tim-cox.dev',
   summary:
-    'Senior Frontend Engineer who has shipped 40+ production web applications across gaming, healthcare, and enterprise, with major properties reaching 2 million daily pageviews. The sole technical owner of frontend architecture on small teams, making every stack, design system, and infrastructure decision. Shipped game platforms for EverQuest, DC Universe Online, PlanetSide, and H1Z1 at Sony, owned most of the frontend for Ashes of Creation at Intrepid Studios, and built two healthcare applications from scratch at Ambry Genetics. Looking to bring deep frontend expertise and product thinking to teams building AI-powered products, developer tools, or customer-facing platforms.',
+    "Frontend engineer with extensive experience across gaming, healthcare, and enterprise web. I've shipped 40+ production apps, including sites that hit 2 million pageviews a day. On most teams I was the only frontend person, so the stack, design system, and infrastructure calls were mine. That includes the game platforms for EverQuest, DC Universe Online, PlanetSide, and H1Z1 at Sony, most of the frontend for Ashes of Creation, and two healthcare apps built from scratch at Ambry. Now looking at teams building AI products, developer tools, or customer-facing platforms.",
   skillGroups: [
     {
       label: 'Core Stack',
@@ -96,12 +97,12 @@ export const resume: Resume = {
       company: 'Independent Study & Freelance',
       location: 'Ontario, CA',
       period: 'March 2026 - Present',
-      blurb: 'Self-directed learning and exploration following studio closure.',
+      blurb: '',
       roles: [
         {
           bullets: [
-            'Expanding into backend development with Python; exploring AI-assisted development workflows',
-            'Building projects with AI APIs and modern frontend tooling to stay current with industry trends',
+            "Since the studio closed I've been learning Python and backend work and building small projects against AI APIs. I'm also taking classes on how best to use Claude.",
+            'Built my portfolio site at tim-cox.dev.',
           ],
         },
       ],
@@ -116,14 +117,16 @@ export const resume: Resume = {
           title:
             'Senior Frontend Engineer (Sep 2025 - Feb 2026) / Frontend Engineer (Jun 2022 - Sep 2025)',
           bullets: [
-            'Owned most of the frontend platform for Ashes of Creation: player accounts, e-commerce store, news system, profiles, homepage, and internal operations tools',
-            'Improved performance 35-45% by optimizing rendering, data fetching, and CloudFront caching; profiled bottlenecks with Datadog and Sentry',
-            'Architected a Tailwind design system from Figma specs: tokens, typography, breakpoints, accessibility, and shared components, eliminating duplicated UI code across teams',
-            'Built the auth and account system: registration, login, 2FA, email verification, purchase history, and code redemption with client/server validation and duplicate-submission protection',
-            'Connected Strapi CMS to Next.js through GraphQL with tag-based cache invalidation; built the news system with article pages, pagination, tag filtering, and dynamic routes',
-            'Built internal tools for support and ops teams: account management, permissions, bans, and entitlements with Auth0 role-based access',
-            'Led migration from legacy Angular to React and Next.js, cutting technical debt and improving load times 25-30%',
-            'Set up testing infrastructure (Jest, RTL, Playwright) with GitHub Actions CI; ran accessibility audits and mentored developers on standards',
+            'Owned most of the frontend for Ashes of Creation: accounts, store, news, profiles, homepage, and the internal ops tools.',
+            'Researched the options and chose Next.js as the framework for Ashes of Creation.',
+            'Cut load times by over a third through rendering and data-fetching fixes and CloudFront caching. Datadog and Sentry showed me where the bottlenecks were.',
+            'The site crashed under load on launch day, with traffic in the hundreds of thousands. I fixed the image caching in CloudFront and got it back up.',
+            'Built a Tailwind design system from the Figma specs, so teams stopped duplicating UI code.',
+            'Wrote the auth flow: registration, login, 2FA, and code redemption, with protection against duplicate submissions.',
+            'Hooked Strapi into Next.js over GraphQL with tag-based cache invalidation, and built the news system on top of it.',
+            'Made the support and ops tools for bans, permissions, and entitlements, locked down with Auth0 roles.',
+            'Led the move from legacy Angular to React and Next.js. Pages loaded at least 25% faster.',
+            'Set up Jest, RTL, and Playwright on GitHub Actions, ran accessibility audits, and mentored devs on standards.',
           ],
         },
       ],
@@ -138,11 +141,11 @@ export const resume: Resume = {
         {
           title: 'Senior Software Engineer (Frontend Platform Owner)',
           bullets: [
-            'Sole frontend engineer for two healthcare applications: a patient payment portal processing thousands of monthly transactions and an end-to-end sample-kit fulfillment system for genetic testing',
-            'Built the Angular payment portal from scratch: forms, invoices, credit card integration, validation, accessible layouts, and error handling for patient financial data',
-            'Designed and shipped the React-based kit fulfillment system end-to-end: orders, patient data, kit selection, address validation, inventory, shipping labels, and tracking',
-            'Led Bootstrap 2-to-4 migration fixing accessibility and responsive issues; built reusable component library that cut new feature development time 15-20%',
-            'Restructured frontend architecture and Webpack build pipeline, reducing deployment failures and improving cross-environment consistency',
+            'Sole frontend engineer on two healthcare apps: a patient payment portal handling thousands of transactions a month, and a sample-kit fulfillment system for genetic testing.',
+            'Built the payment portal in Angular from scratch, including invoices, card handling, and validation for patient financial data.',
+            'Designed the kit fulfillment system in React, from ordering through shipping labels and tracking.',
+            'Moved us from Bootstrap 2 to 4 and fixed accessibility and responsive problems along the way. The component library I built after that made new features more than 15% faster to ship.',
+            'Reworked the frontend architecture and Webpack build, which cut deployment failures.',
           ],
         },
       ],
@@ -156,9 +159,9 @@ export const resume: Resume = {
         {
           title: 'Senior Software Engineer (Sole Frontend Developer)',
           bullets: [
-            'Built Clarity, an Angular clinical application used by nurses for allergy testing: patient intake, dosage calculations, treatment schedules, reporting, and API integration',
-            'Maintained company web platforms for internal and customer-facing use',
-            'Introduced Webpack to modernize builds; partnered with backend engineers on frontend practices and deployment consistency',
+            'Built Clarity, an Angular app nurses used for allergy testing. It handled patient intake, dosage calculations, treatment schedules, and reporting.',
+            'Kept the company\'s internal and customer-facing web platforms running.',
+            'Brought in Webpack to modernize the builds and worked with the backend engineers on deployment consistency.',
           ],
         },
       ],
@@ -185,13 +188,13 @@ export const resume: Resume = {
         {
           title: 'Senior Web Developer (Jul 2010 - Jul 2015) / Web Developer (Jun 1999 - Jul 2010)',
           bullets: [
-            'Shipped 40+ production sites and applications across EverQuest, Star Wars Galaxies, PlanetSide, DC Universe Online, H1Z1, and other franchises, with major properties reaching 2 million daily pageviews',
+            'Shipped sites and applications for EverQuest, Star Wars Galaxies, PlanetSide, DC Universe Online, H1Z1, and other franchises.',
             'Started on browser-based games including Wheel of Fortune Online, JEOPARDY! Online, and Tanarus before moving to the major MMO web platforms',
-            'Led frontend for game sites, account systems, forums, character pages, expansion launches, and marketing campaigns using JavaScript, jQuery, PHP, and REST APIs',
-            'Built AJAX-driven account management and code-redemption systems supporting e-commerce and digital entitlements',
-            'Optimized registration and conversion flows through A/B testing (Tealium, Google Analytics), improving player engagement ~30%',
-            "Built PlayStation 3's online store and registration flow; digital transactions increased 15-20% after launch",
-            'Mentored junior developers, reviewed code, and coordinated across game teams, designers, and engineers during live launches and content updates',
+            'Led the frontend for game sites, account systems, forums, and character pages, plus expansion launches and marketing campaigns. Worked in JavaScript, jQuery, PHP, and REST APIs.',
+            'Built the AJAX account management and code redemption systems behind game e-commerce and digital entitlements.',
+            'A/B tested registration and conversion flows with Tealium and Google Analytics. Player engagement went up about 30%.',
+            'Built the PlayStation 3 online store and registration flow. Digital transactions went up more than 15% after launch.',
+            'Mentored junior developers, reviewed code, and worked with game teams, designers, and engineers during live launches.',
           ],
         },
       ],
@@ -202,4 +205,5 @@ export const resume: Resume = {
     focus: 'Communications',
     location: 'La Mirada, CA',
   },
+  hobbies: 'Video games, board games, tabletop role-playing games, cooking, 3D printing',
 };

@@ -149,9 +149,11 @@ export default function ResumePage() {
               {job.location ? (
                 <p className="mt-1 text-sm text-ink-faint">{job.location}</p>
               ) : null}
-              <p className="mt-3 text-sm leading-relaxed text-ink-muted">
-                {job.blurb}
-              </p>
+              {job.blurb ? (
+                <p className="mt-3 text-sm leading-relaxed text-ink-muted">
+                  {job.blurb}
+                </p>
+              ) : null}
               <div className="mt-5 space-y-6">
                 {job.roles.map((role, roleIndex) => {
                   const { title, period } = role;
@@ -189,6 +191,13 @@ export default function ResumePage() {
         </p>
         <p className="text-sm text-ink-faint">{resume.education.location}</p>
       </section>
+
+      {resume.hobbies ? (
+        <section className="mt-8 rounded-xl border border-line bg-canvas-deep/70 p-6 sm:p-8">
+          <h2 className="font-display text-xl font-semibold text-ink">Hobbies</h2>
+          <p className="mt-3 text-ink-muted">{resume.hobbies}</p>
+        </section>
+      ) : null}
 
       <p className="mt-12 text-ink-muted">
         Prefer case studies?{" "}

@@ -1,4 +1,4 @@
-/** Resume content mirrored from the latest Tim_Cox_Resume (Dec 2026) */
+/** Resume content mirrored from the latest Tim_Cox_Resume (Dec 4, 2026) */
 
 export const resumeFiles = {
   pdf: '/resume/Tim-Cox-Resume.pdf',
@@ -31,7 +31,7 @@ type Resume = {
   websiteLabel: string;
   summary: string;
   skillGroups: { label: string; items: string[] }[];
-  professionalDevelopment: string;
+  professionalDevelopment?: string;
   experience: ResumeJob[];
   education: { school: string; focus: string; location: string };
 };
@@ -47,154 +47,151 @@ export const resume: Resume = {
   website: 'https://tim-cox.dev',
   websiteLabel: 'tim-cox.dev',
   summary:
-    'Frontend engineer with extensive experience owning whole web platforms, usually as the sole or lead frontend developer, mostly in games and healthcare, with full-stack work in Node.js, Express, and MongoDB. Shipped 40+ production sites, including EverQuest, DC Universe Online, PlanetSide 2, and Ashes of Creation, some at 2 million pageviews a day. Works in React, Next.js, and TypeScript, with Cursor and Claude Code in the daily workflow.',
+    'Senior Frontend Engineer who has shipped 40+ production web applications across gaming, healthcare, and enterprise, with major properties reaching 2 million daily pageviews. The sole technical owner of frontend architecture on small teams, making every stack, design system, and infrastructure decision. Shipped game platforms for EverQuest, DC Universe Online, PlanetSide, and H1Z1 at Sony, owned most of the frontend for Ashes of Creation at Intrepid Studios, and built two healthcare applications from scratch at Ambry Genetics. Looking to bring deep frontend expertise and product thinking to teams building AI-powered products, developer tools, or customer-facing platforms.',
   skillGroups: [
+    {
+      label: 'Core Stack',
+      items: ['React', 'Next.js', 'TypeScript', 'Tailwind CSS', 'Node.js', 'GraphQL'],
+    },
     {
       label: 'Frontend',
       items: [
-        'React',
-        'Next.js',
-        'TypeScript',
-        'JavaScript',
-        'HTML',
-        'CSS',
-        'Tailwind',
+        'HTML5',
+        'CSS3',
+        'SCSS',
+        'Redux',
+        'React Query',
+        'Context API',
+        'SSR/SSG/ISR',
+        'React Native',
         'Angular',
       ],
     },
     {
-      label: 'Data and backend',
-      items: [
-        'GraphQL',
-        'REST',
-        'React Query',
-        'Redux',
-        'Node.js',
-        'Express',
-        'MongoDB',
-        'Strapi',
-        'Auth0',
-        'PHP',
-      ],
+      label: 'Testing & Quality',
+      items: ['Jest', 'React Testing Library', 'Playwright', 'WCAG/ARIA', 'Lighthouse'],
     },
     {
-      label: 'Testing and accessibility',
-      items: [
-        'Jest',
-        'React Testing Library',
-        'Playwright',
-        'Lighthouse',
-        'WCAG',
-        'Screen reader testing',
-      ],
-    },
-    {
-      label: 'Tools',
+      label: 'Infrastructure',
       items: [
         'AWS CloudFront',
-        'Datadog',
-        'Sentry',
         'GitHub Actions',
+        'CI/CD',
         'Docker',
         'Webpack',
-        'Figma',
-        'Jira',
-        'Cursor',
-        'Claude Code',
+        'Datadog',
+        'Sentry',
+        'MongoDB',
+        'Express',
+        'REST APIs',
       ],
     },
+    {
+      label: 'Languages & Tools',
+      items: ['Python', 'PHP', 'Auth0', 'Figma', 'Git', 'Jira'],
+    },
   ],
-  professionalDevelopment:
-    'React Native, Python, AI-assisted development, and classes on building agents with Claude',
   experience: [
+    {
+      company: 'Independent Study & Freelance',
+      location: 'Ontario, CA',
+      period: 'March 2026 - Present',
+      blurb: 'Self-directed learning and exploration following studio closure.',
+      roles: [
+        {
+          bullets: [
+            'Expanding into backend development with Python; exploring AI-assisted development workflows',
+            'Building projects with AI APIs and modern frontend tooling to stay current with industry trends',
+          ],
+        },
+      ],
+    },
     {
       company: 'Intrepid Studios',
       location: 'Remote',
       period: 'June 2022 - February 2026',
-      blurb:
-        'Studio behind Ashes of Creation. It closed in 2026 and the whole staff was laid off.',
+      blurb: 'MMO studio behind Ashes of Creation. Closed in 2026; entire staff laid off.',
       roles: [
         {
           title:
-            'Senior Frontend Engineer (Sep 2025 - Feb 2026), Frontend Engineer (Jun 2022 - Sep 2025)',
+            'Senior Frontend Engineer (Sep 2025 - Feb 2026) / Frontend Engineer (Jun 2022 - Sep 2025)',
           bullets: [
-            'Owned most of the frontend for the Ashes of Creation web platform, which peaked at about 1 million pageviews a day: accounts, profiles, news, homepage, the store, and internal tools.',
-            'Improved performance by 35% or more by fixing rendering and data-fetching problems and tuning CloudFront caching. Raised Lighthouse scores with image optimization, lazy loading, code splitting, and server-side rendering, and used Chrome DevTools, Datadog, and Sentry to track problems down.',
-            'Fixed the site when it started crashing under launch-day load, by correcting how images were cached in CloudFront.',
-            'Led the move from legacy Angular apps to React and Next.js, using Cursor and ChatGPT to speed up the refactoring. Load times dropped by at least 25%.',
-            'Turned Figma designs into a Tailwind design system for the main site, shared by our two-person frontend team.',
-            'Shipped the account system for hundreds of thousands of players: sign-up, login, 2FA, email verification, and purchase history, with client and server validation and double-submit protection.',
-            'Built the store: product cards, cart and checkout, promotions, and entitlements. The launch drew hundreds of thousands of visitors and tens of thousands of orders.',
-            'Developed the news and homepage content: article pages, tag filtering, banners, and carousels. Strapi feeds Next.js over GraphQL with tag-based invalidation, so published content stays current.',
-            'Created the internal tools the support team used as their only way to look up accounts, fix entitlements, and resolve customer issues, locked down with Auth0 and role-based access. Also wrote some Node.js and Express routes and models on MongoDB.',
-            "Set up Jest, React Testing Library, and Playwright in GitHub Actions so failing tests blocked the build, and wrote Cursor rules so the team's AI-assisted code followed our standards.",
-            'Ran accessibility audits, reviewed code, and mentored other developers.',
+            'Owned most of the frontend platform for Ashes of Creation: player accounts, e-commerce store, news system, profiles, homepage, and internal operations tools',
+            'Improved performance 35-45% by optimizing rendering, data fetching, and CloudFront caching; profiled bottlenecks with Datadog and Sentry',
+            'Architected a Tailwind design system from Figma specs: tokens, typography, breakpoints, accessibility, and shared components, eliminating duplicated UI code across teams',
+            'Built the auth and account system: registration, login, 2FA, email verification, purchase history, and code redemption with client/server validation and duplicate-submission protection',
+            'Connected Strapi CMS to Next.js through GraphQL with tag-based cache invalidation; built the news system with article pages, pagination, tag filtering, and dynamic routes',
+            'Built internal tools for support and ops teams: account management, permissions, bans, and entitlements with Auth0 role-based access',
+            'Led migration from legacy Angular to React and Next.js, cutting technical debt and improving load times 25-30%',
+            'Set up testing infrastructure (Jest, RTL, Playwright) with GitHub Actions CI; ran accessibility audits and mentored developers on standards',
           ],
         },
       ],
     },
     {
       company: 'Ambry Genetics',
-      location: 'Hybrid',
+      location: 'Aliso Viejo, CA',
       period: 'December 2017 - April 2022',
-      blurb: 'Genetic testing company focused on hereditary cancer risk.',
+      blurb:
+        'Genetic testing and diagnostics, focused on hereditary cancer risk and precision medicine.',
       roles: [
         {
-          title: 'Senior Front End Engineer and UI/UX Designer',
+          title: 'Senior Software Engineer (Frontend Platform Owner)',
           bullets: [
-            'Sole frontend engineer on two healthcare apps: a patient payment portal used by thousands of people a month, and a sample-kit fulfillment system.',
-            'Built the payment portal in Angular: forms, invoices, credit-card integration, accessible responsive layouts, and error handling.',
-            'Designed and built the React frontend for the kit system, which handled hundreds of kits a week: orders, address validation, inventory, shipping labels, tracking, and returned samples.',
-            'Led the Bootstrap 2 to 4 migration, which fixed accessibility and responsive problems across key apps, and built reusable components that cut the time to build new features by at least 15%.',
-            'Cleaned up the frontend architecture and the Webpack build and deploy process, which cut down on environment problems.',
+            'Sole frontend engineer for two healthcare applications: a patient payment portal processing thousands of monthly transactions and an end-to-end sample-kit fulfillment system for genetic testing',
+            'Built the Angular payment portal from scratch: forms, invoices, credit card integration, validation, accessible layouts, and error handling for patient financial data',
+            'Designed and shipped the React-based kit fulfillment system end-to-end: orders, patient data, kit selection, address validation, inventory, shipping labels, and tracking',
+            'Led Bootstrap 2-to-4 migration fixing accessibility and responsive issues; built reusable component library that cut new feature development time 15-20%',
+            'Restructured frontend architecture and Webpack build pipeline, reducing deployment failures and improving cross-environment consistency',
           ],
         },
       ],
     },
     {
       company: 'NetBrains',
-      location: 'California',
+      location: 'Irvine, CA',
       period: 'November 2015 - October 2017',
-      blurb: 'Network automation platform for enterprise IT teams.',
+      blurb: 'Network automation and troubleshooting tools for enterprise IT teams.',
       roles: [
         {
-          title: 'Software Engineer',
+          title: 'Senior Software Engineer (Sole Frontend Developer)',
           bullets: [
-            'Sole frontend developer on Clarity, an Angular app that moved allergy-testing workflows for nurses online: patient intake, results, dosage calculations, and treatment schedules.',
-            'Replaced manual testing steps with a faster workflow with fewer errors. Introduced Webpack and made deployments more consistent with the backend team.',
+            'Built Clarity, an Angular clinical application used by nurses for allergy testing: patient intake, dosage calculations, treatment schedules, reporting, and API integration',
+            'Maintained company web platforms for internal and customer-facing use',
+            'Introduced Webpack to modernize builds; partnered with backend engineers on frontend practices and deployment consistency',
           ],
         },
       ],
     },
     {
       company: 'Disney Consumer Products',
-      location: 'California',
-      blurb:
-        "Disney's licensed merchandise and retail division. The department closed shortly after I joined.",
+      location: 'Burbank, CA',
+      period: 'July 2015 - September 2015',
+      blurb: "Disney's licensed merchandise and retail arm. Department shut down shortly after hire.",
       roles: [
         {
-          title: 'Senior Web Developer',
           bullets: [
-            "Wrote Java, JSP, PHP, and MySQL features for the Imagicademy learning suite, including email capture for marketing campaigns, and set up the team's Tomcat and Spring environments.",
+            "Built Java, JSP, PHP, and MySQL features for Disney's Imagicademy learning suite, including email capture for marketing campaigns; configured Tomcat and Spring environments",
           ],
         },
       ],
     },
     {
-      company: 'Sony Online Entertainment (later Daybreak Game Company)',
+      company: 'Sony Online Entertainment',
       location: 'San Diego, CA',
-      blurb:
-        "Sony's online gaming division, developing massively multiplayer games and the web platforms around them.",
+      period: 'June 1999 - July 2015',
+      blurb: "Sony's online gaming division, later renamed Daybreak Game Company.",
       roles: [
         {
-          title: 'Senior Web Developer / Web Developer',
+          title: 'Senior Web Developer (Jul 2010 - Jul 2015) / Web Developer (Jun 1999 - Jul 2010)',
           bullets: [
-            'Built and supported 40+ sites and apps across nearly every SOE game, including EverQuest, Star Wars Galaxies, PlanetSide 2, and H1Z1. EverQuest and EverQuest II peaked around 2 million pageviews a day, Star Wars Galaxies around 1.5 million.',
-            'Built a campaign site from scratch in about four hours after marketing published its URL early.',
-            'Started on browser games like Wheel of Fortune Online, JEOPARDY! Online, and Tanarus, then moved on to the MMO sites.',
-            'Led frontend and production support for game sites, account systems, forums, character pages, expansion sales, and launch pages, using JavaScript, jQuery, AJAX, PHP, and REST APIs.',
-            'Ran A/B tests on the main account registration flow with Tealium, Google Analytics, and Google Tag Manager, which raised signups by about 30%. Also built the PlayStation online store and registration flow.',
-            'Mentored junior developers, reviewed code, and worked directly with game teams, designers, and artists on launches and live updates.',
+            'Shipped 40+ production sites and applications across EverQuest, Star Wars Galaxies, PlanetSide, DC Universe Online, H1Z1, and other franchises, with major properties reaching 2 million daily pageviews',
+            'Started on browser-based games including Wheel of Fortune Online, JEOPARDY! Online, and Tanarus before moving to the major MMO web platforms',
+            'Led frontend for game sites, account systems, forums, character pages, expansion launches, and marketing campaigns using JavaScript, jQuery, PHP, and REST APIs',
+            'Built AJAX-driven account management and code-redemption systems supporting e-commerce and digital entitlements',
+            'Optimized registration and conversion flows through A/B testing (Tealium, Google Analytics), improving player engagement ~30%',
+            "Built PlayStation 3's online store and registration flow; digital transactions increased 15-20% after launch",
+            'Mentored junior developers, reviewed code, and coordinated across game teams, designers, and engineers during live launches and content updates',
           ],
         },
       ],
@@ -202,7 +199,7 @@ export const resume: Resume = {
   ],
   education: {
     school: 'Biola University',
-    focus: 'Coursework in Communications',
+    focus: 'Communications',
     location: 'La Mirada, CA',
   },
 };

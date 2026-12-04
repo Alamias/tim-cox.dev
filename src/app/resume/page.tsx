@@ -95,14 +95,16 @@ export default function ResumePage() {
         </p>
       </section>
 
-      <section className="mt-12">
-        <h2 className="font-display text-xl font-semibold text-ink">
-          Professional development
-        </h2>
-        <p className="mt-4 text-base leading-relaxed text-ink-muted">
-          {resume.professionalDevelopment}
-        </p>
-      </section>
+      {resume.professionalDevelopment ? (
+        <section className="mt-12">
+          <h2 className="font-display text-xl font-semibold text-ink">
+            Professional development
+          </h2>
+          <p className="mt-4 text-base leading-relaxed text-ink-muted">
+            {resume.professionalDevelopment}
+          </p>
+        </section>
+      ) : null}
 
       <section className="mt-12">
         <h2 className="font-display text-xl font-semibold text-ink">

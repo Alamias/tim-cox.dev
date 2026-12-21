@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { certifications, formatIssued } from "@/data/certifications";
 import { profile } from "@/data/experience";
 import { pageMetadata } from "@/data/seo";
 
@@ -37,6 +38,36 @@ export default function AboutPage() {
           {profile.education.focus} · {profile.education.school}
         </p>
         <p className="text-sm text-ink-faint">{profile.education.years}</p>
+      </section>
+
+      <section className="mt-8 rounded-xl border border-line bg-canvas-deep/70 p-6 sm:p-8">
+        <h2 className="font-display text-xl font-semibold text-ink">Certifications</h2>
+        <ul className="mt-3 space-y-2">
+          {certifications.map((cert) => (
+            <li key={cert.slug} className="text-ink-muted">
+              <Link
+                href={`/certifications#${cert.slug}`}
+                className="font-semibold text-ink hover:text-accent"
+              >
+                {cert.title}
+              </Link>
+              {" · "}
+              {cert.issuer}
+              <span className="block text-sm text-ink-faint">
+                Issued <time dateTime={cert.issued}>{formatIssued(cert.issued)}</time>
+                {" · "}
+                <a
+                  href={cert.verifyUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-accent hover:text-accent-deep"
+                >
+                  Verify<span className="sr-only"> {cert.title} (opens in a new tab)</span>
+                </a>
+              </span>
+            </li>
+          ))}
+        </ul>
       </section>
 
       <section className="mt-10">

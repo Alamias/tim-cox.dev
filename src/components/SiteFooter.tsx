@@ -24,6 +24,7 @@ export function SiteFooter() {
           {[
             { href: "/work", label: "Work" },
             { href: "/resume", label: "Resume" },
+            { href: "/certifications", label: "Certifications" },
             { href: "/about", label: "About" },
             { href: "/contact", label: "Contact" },
             { href: profile.linkedin, label: "LinkedIn", external: true },

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { certifications } from "./certifications";
 import { profile } from "./experience";
 
 export const siteUrl = "https://tim-cox.dev";
@@ -149,6 +150,18 @@ export function personJsonLd() {
           "UI architecture",
           "Web performance",
         ],
+        hasCredential: certifications.map((cert) => ({
+          "@type": "EducationalOccupationalCredential",
+          name: cert.title,
+          credentialCategory: cert.kind,
+          dateCreated: cert.issued,
+          url: cert.verifyUrl,
+          recognizedBy: {
+            "@type": "Organization",
+            name: cert.issuer,
+            url: cert.issuerUrl,
+          },
+        })),
         alumniOf: {
           "@type": "CollegeOrUniversity",
           name: "Biola University",

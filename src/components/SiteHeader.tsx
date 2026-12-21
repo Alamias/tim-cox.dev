@@ -14,6 +14,7 @@ import clsx from 'clsx';
 const links = [
   { href: '/work', label: 'Work' },
   { href: '/resume', label: 'Resume' },
+  { href: '/certifications', label: 'Certifications' },
   { href: '/about', label: 'About' },
   { href: '/contact', label: 'Contact' },
 ];

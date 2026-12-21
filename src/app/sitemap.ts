@@ -9,6 +9,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "",
     "/work",
     "/resume",
+    "/certifications",
     "/about",
     "/contact",
   ].map((path) => ({

@@ -202,7 +202,7 @@ export const experiences: Experience[] = [
     company: 'Disney Consumer Products',
     shortName: 'Disney',
     role: 'Senior Web Developer',
-    location: 'Glendale, CA',
+    location: 'Burbank, CA',
     start: '2015',
     end: '2015',
     period: '',

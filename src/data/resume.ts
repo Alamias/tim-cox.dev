@@ -57,15 +57,16 @@ export const resume: Resume = {
   ],
   experience: [
     {
-      company: "Independent Consulting",
+      company: "Independent Study and Projects",
       location: "Ontario, CA",
-      period: "February 2026 - Present",
+      period: "March 2026 - Present",
       blurb: "",
       roles: [
         {
           bullets: [
-            "Consulting on web app architecture and full-stack builds with React, TypeScript, Next.js, and Node.js, including SEO and adding AI features to existing products.",
-            "Picking up more Python and backend work, and built my portfolio site at tim-cox.dev.",
+            "Learning Python and backend development, and building small projects against AI APIs since the studio closed.",
+            "Designed and built my portfolio site, tim-cox.dev.",
+            "Taking classes on building agents with Claude.",
           ],
         },
       ],

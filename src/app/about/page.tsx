@@ -37,7 +37,6 @@ export default function AboutPage() {
         <p className="mt-3 text-ink-muted">
           {profile.education.focus} · {profile.education.school}
         </p>
-        <p className="text-sm text-ink-faint">{profile.education.years}</p>
       </section>
 
       <section className="mt-8 rounded-xl border border-line bg-canvas-deep/70 p-6 sm:p-8">

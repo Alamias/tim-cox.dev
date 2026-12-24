@@ -14,9 +14,11 @@ import type { GalleryImage } from "@/data/types";
 export function ArchiveGallery({
   images,
   company,
+  hideYears = false,
 }: {
   images: GalleryImage[];
   company: string;
+  hideYears?: boolean;
 }) {
   const [activeIndex, setActiveIndex] = useState<number | null>(null);
   const closeRef = useRef<HTMLButtonElement>(null);
@@ -110,7 +112,7 @@ export function ArchiveGallery({
               whileHover={{ y: -4 }}
               onClick={() => setActiveIndex(index)}
               className="gallery-frame group w-full min-h-11 overflow-hidden rounded-lg text-left"
-              aria-label={`Open screenshot: ${image.title}, ${image.year}`}
+              aria-label={`Open screenshot: ${image.title}${hideYears ? "" : `, ${image.year}`}`}
             >
               <div className="relative aspect-[16/10] bg-canvas-deep">
                 <Image
@@ -124,7 +126,9 @@ export function ArchiveGallery({
               </div>
               <div className="border-t border-line bg-canvas-deep/90 px-4 py-3">
                 <p className="text-sm font-semibold text-ink">{image.title}</p>
-                <p className="mt-0.5 text-xs text-ink-faint">{image.year}</p>
+                {!hideYears && (
+                  <p className="mt-0.5 text-xs text-ink-faint">{image.year}</p>
+                )}
               </div>
             </motion.button>
           </li>
@@ -217,10 +221,14 @@ export function ArchiveGallery({
                     {active.title}
                   </p>
                   <p id={descId} className="text-sm text-ink-muted">
-                    {active.year}
-                    {images.length > 1
-                      ? ` · ${activeIndex + 1} of ${images.length}`
-                      : ""}
+                    {[
+                      hideYears ? null : active.year,
+                      images.length > 1
+                        ? `${activeIndex + 1} of ${images.length}`
+                        : null,
+                    ]
+                      .filter(Boolean)
+                      .join(" · ")}
                     <span className="sr-only">
                       . Swipe or use left and right arrow keys to navigate. Press
                       Escape to close.

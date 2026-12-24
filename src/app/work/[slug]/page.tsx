@@ -247,6 +247,7 @@ export default async function ExperiencePage({ params }: Props) {
                     <ArchiveGallery
                       images={section.images}
                       company={exp.company}
+                      hideYears={exp.slug === 'soe'}
                     />
                   </div>
                 </div>
@@ -256,6 +257,7 @@ export default async function ExperiencePage({ params }: Props) {
               <ArchiveGallery
                 images={exp.gallery}
                 company={exp.company}
+                hideYears={exp.slug === 'soe'}
               />
             </div>
           }

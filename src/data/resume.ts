@@ -101,7 +101,7 @@ export const resume: Resume = {
       blurb: "Genetic testing company focused on hereditary cancer risk and precision medicine.",
       roles: [
         {
-          title: "Senior Software Engineer",
+          title: "Senior Front End Engineer and UI/UX Designer",
           bullets: [
             "Only frontend engineer on two healthcare apps, both built from scratch.",
             "Patients used the Angular payment portal I built to view invoices and pay by card, thousands of them each month.",
@@ -121,9 +121,9 @@ export const resume: Resume = {
       blurb: "Network automation and troubleshooting tools for enterprise IT teams.",
       roles: [
         {
-          title: "Senior Software Engineer, sole frontend developer",
+          title: "Software Engineer",
           bullets: [
-            "Built Clarity, an Angular app nurses used to run allergy tests, from patient intake to treatment schedules.",
+            "As the only frontend developer, built Clarity, an Angular app nurses used to run allergy tests, from patient intake to treatment schedules.",
             "Kept our internal and customer-facing web apps running and moved the builds to Webpack.",
             "Helped the backend developers get comfortable with frontend code and CSS.",
             "Swapped manual testing steps for a quicker process with fewer mistakes.",
